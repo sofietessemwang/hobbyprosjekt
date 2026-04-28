@@ -11,7 +11,7 @@ function App() {
         </a>
       </p>
       <p>
-        Du kan endre koden i <code>src/App.jsx</code>
+        HALLAAAAAAAA <code>src/App.jsx</code>
       </p>
     </div>
   );
